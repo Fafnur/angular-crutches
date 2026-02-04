@@ -1,6 +1,8 @@
 {
   "name": "angular-crutches",
   "version": "0.0.0",
+  "license": "MIT",
+  "description": "his project is a collection of pragmatic, sometimes hacky solutions for common Angular pain points that tend to appear in almost every real-world project. It focuses on workarounds, architectural tweaks, and practical fixes for limitations, bugs, or missing features in the Angular ecosystem, prioritizing real production needs over theoretical purity.",
   "scripts": {
     "ng": "ng",
     "start": "ng serve",
